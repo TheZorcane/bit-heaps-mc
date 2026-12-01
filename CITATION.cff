@@ -1,14 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this formalization or these scripts, please cite the paper."
-title: "Supplementary material: Exact multiplicative complexity of bit heaps and multi-operand addition"
+title: "Supplementary material: Exact multiplicative complexity of multi-operand addition and bit heaps"
 type: software
 authors:
   - family-names: Rosenbaum
     given-names: Ido
-version: "1.0.0"
-doi: 10.5281/zenodo.24474108
+version: "1.1.0"
 repository-code: "https://github.com/TheZorcane/bit-heaps-mc"
-date-released: 2026-11-23
+date-released: 2026-12-01
 license: [MIT, CC-BY-4.0]
 keywords:
   - multiplicative complexity
@@ -18,7 +17,7 @@ keywords:
   - Lean 4
 preferred-citation:
   type: article
-  title: "Exact multiplicative complexity of bit heaps and multi-operand addition"
+  title: "Exact multiplicative complexity of multi-operand addition and bit heaps"
   authors:
     - family-names: Rosenbaum
       given-names: Ido

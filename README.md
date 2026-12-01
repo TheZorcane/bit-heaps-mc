@@ -1,11 +1,26 @@
-# Supplementary material: Exact multiplicative complexity of bit heaps and multi-operand addition
+# Supplementary material: Exact multiplicative complexity of multi-operand addition and bit heaps
 
 Ido Rosenbaum, 2026. License: see `LICENSE` (CC BY 4.0 for documentation and data; MIT for the code; the
 vendored drat-trim sources in `verifier/vendor/` keep their own license).
 
-- Paper: Ido Rosenbaum, *Exact multiplicative complexity of bit heaps and multi-operand addition*, IACR
+- Paper: Ido Rosenbaum, *Exact multiplicative complexity of multi-operand addition and bit heaps*, IACR
   Cryptology ePrint Archive 2026/EPRINT_ID.
-- Archived version of these files: https://doi.org/10.5281/zenodo.24474108
+- Archived versions of these files: https://doi.org/10.5281/zenodo.24474108 (version 1.0.0; the record page links to
+  later versions).
+
+## Version 1.1.0 (December 2026)
+
+This version accompanies the revised paper. The files of version 1.0.0 are unchanged; the folder `revision/` is new:
+- `revision/indep_p3.py`, `revision/dump_p3.py`: the second, independent SAT encoding for Proposition 9.4
+  (MC(P_3) = 5), with the CNF/LRAT hashes and checker results in `revision/README.md`. Both refutations of
+  Proposition 9.4 are accepted by the formally verified checker cake_lpr, by drat-trim's lrat-check and by
+  `verifier/lrat_check.py`.
+- `revision/extra_checks.py`: computations marked "(computed)" that are new in the revised paper.
+
+Numbering below refers to the first version of the paper. In the revised paper: old Theorem 2 is Theorem 1.1,
+old Theorem 1 (Theorem 9.1) is Theorem 1.2, old Theorem 4 (Corollary 9.2) is Corollary 1.3, old Theorem 3.1 is
+Theorem 3.1, old Theorem 6.1 is Theorem 4.3, old Theorem 8.1 is Theorem 5.6, old Section 11 is Section 7, and
+old Section 15 is Appendix D.
 
 These files accompany the paper. They contain the Lean 4 formalization of the results for addition and
 scripts that reproduce most of the computations in the paper. Section 15 of the paper lists what is
