@@ -5,8 +5,8 @@ vendored drat-trim sources in `verifier/vendor/` keep their own license).
 
 - Paper: Ido Rosenbaum, *Exact multiplicative complexity of multi-operand addition and bit heaps*, IACR
   Cryptology ePrint Archive 2026/EPRINT_ID.
-- Archived versions of these files: https://doi.org/10.5281/zenodo.24474108 (version 1.0.0; the record page links to
-  later versions).
+- Archived versions of these files: https://doi.org/10.5281/zenodo.24474107 (all versions; resolves to the latest).
+  Version 1.0.0: https://doi.org/10.5281/zenodo.24474108. Version 1.1.0: https://doi.org/10.5281/zenodo.24722086.
 
 ## Version 1.1.0 (December 2026)
 

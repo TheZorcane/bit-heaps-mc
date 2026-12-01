@@ -6,6 +6,7 @@ authors:
   - family-names: Rosenbaum
     given-names: Ido
 version: "1.1.0"
+doi: 10.5281/zenodo.24474107
 repository-code: "https://github.com/TheZorcane/bit-heaps-mc"
 date-released: 2026-12-01
 license: [MIT, CC-BY-4.0]
