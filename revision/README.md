@@ -2,11 +2,17 @@
 
 `extra_checks.py`: the computations marked "(computed)" that are new in this version: the degree of msb(x+y+2 mod 2^n) (Section 4) and Remark 5.4. Run `python3 extra_checks.py` (needs numpy).
 
-## MC(P_3) = 5: independent re-verification
+## MC(P_3) = 5: computer check
 
-P_3 = (x+y+z, x+y+w) mod 8. Claim: no XAG with 4 AND gates computes P_3 (Proposition 9.4 of the paper).
+P_3 = (x+y+z, x+y+w) mod 8. Claim: no XAG with 4 AND gates computes P_3 (Proposition 7.4 of the revised paper, which gives a hand proof).
 
-Two independent encodings, both refuted by CaDiCaL 3.1.0 with LRAT proofs, and every proof accepted by three
+`p3_hand_proof_check.py` checks the steps of the hand proof exhaustively: the output formulas on all inputs,
+dim V = 4, the key induction step over all 4,194,304 candidate gates, and the factor spans. Run
+`python3 p3_hand_proof_check.py` (standard library only, a few seconds).
+
+The SAT check below is independent of the hand proof.
+
+Two separately written encodings, both refuted by CaDiCaL 3.1.0 with LRAT proofs, and every proof accepted by three
 checkers: cake_lpr (formally verified in CakeML; Tan, Heule, Myreen, TACAS 2021), drat-trim's lrat-check, and the
 supplement's strict RUP checker (verifier/lrat_check.py).
 
@@ -30,4 +36,4 @@ Reproduce the certified run:
 Soundness of the two normal forms used by both encodings: (1) AND-gate operands without constant terms
 ((L+a)(R+b) - LR is affine in inputs and earlier gates and is absorbed downstream); (2) when the number of AND
 gates equals the rank of the targets modulo affine functions (here 4), every gate lies in span(targets)+Aff.
-Both are proved in the paper (proof of Proposition 9.4).
+The reason for (1) is given above; (2) is shown in the proof of Proposition 7.4 of the revised paper.

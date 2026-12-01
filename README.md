@@ -10,11 +10,13 @@ vendored drat-trim sources in `verifier/vendor/` keep their own license).
 
 ## Version 1.1.0 (December 2026)
 
-This version accompanies the revised paper. The files of version 1.0.0 are unchanged; the folder `revision/` is new:
-- `revision/indep_p3.py`, `revision/dump_p3.py`: the second, independent SAT encoding for Proposition 9.4
-  (MC(P_3) = 5), with the CNF/LRAT hashes and checker results in `revision/README.md`. Both refutations of
-  Proposition 9.4 are accepted by the formally verified checker cake_lpr, by drat-trim's lrat-check and by
-  `verifier/lrat_check.py`.
+This version accompanies the revised paper. The files of version 1.0.0 are unchanged; the folder `revision/` is new
+(`p3_hand_proof_check.py` was added after the Zenodo archive of version 1.1.0):
+- `revision/p3_hand_proof_check.py`: an exhaustive check of the hand proof of Proposition 7.4 of the revised
+  paper (MC(P_3) = 5).
+- `revision/indep_p3.py`, `revision/dump_p3.py`: a second, separately written SAT encoding for Proposition 7.4,
+  with the CNF/LRAT hashes and checker results in `revision/README.md`. Both refutations are accepted by the
+  formally verified checker cake_lpr, by drat-trim's lrat-check and by `verifier/lrat_check.py`.
 - `revision/extra_checks.py`: computations marked "(computed)" that are new in the revised paper.
 
 Numbering below refers to the first version of the paper. In the revised paper: old Theorem 2 is Theorem 1.1,
